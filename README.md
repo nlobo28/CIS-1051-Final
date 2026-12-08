@@ -1,5 +1,7 @@
 ### *** Important ***
 
+While this project is coded to work with any person's steam copy and STS2 data, this project obviously won't work if you don't have the game / personal data. Included in the files is a copy of the .run file and .csv file shown in the video linked below so that my work can be properly evaluated for class.
+
 ## STS2 CSV Compiler Overview
 
 #### Video overview:
