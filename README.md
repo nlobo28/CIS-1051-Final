@@ -1,8 +1,11 @@
-STS2 CSV Compiler Overview
+### *** Important ***
 
-Video overview:
+## STS2 CSV Compiler Overview
+
+#### Video overview:
 https://us05web.zoom.us/clips/share/Aqmx3y5FR8KEpwgJvon8kw
 
+#### Personal Comments
 This my final project for my CIS 1051 course at Temple University; I thought it would be fun and interesting to work on as I am data science major and this is one of my favorite indie games. I found that there was a lack of ways to convert data from the game to CSV files online and thought that this would be a helpful thing to create.
 
 I found this project to be enjoyable and it taught me a lot about the programming process. It also helped me to understand more about file reading, iteration, and indexing. 
